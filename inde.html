@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rejuvenecenter | Link in Bio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #F7F3EE;
+            background-image: radial-gradient(circle at 50% 0%, #FFFFFF 0%, #F4EDE4 60%, #EAE0D3 100%);
+            color: #3D3226;
+        }
+        .font-serif-brand {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .btn-card {
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px -4px rgba(182, 151, 106, 0.25);
+        }
+        .btn-card:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body class="min-h-[100dvh] flex flex-col justify-between items-center px-5 py-6 selection:bg-[#B6976A] selection:text-white">
+
+    <!-- Contenedor Principal -->
+    <main class="w-full max-w-sm flex flex-col items-center my-auto">
+        
+        <!-- Logo Circular -->
+        <div class="relative mb-3">
+            <div class="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-[#B6976A] via-[#DFC8A2] to-[#9E7E53] shadow-md">
+                <div class="w-full h-full rounded-full overflow-hidden bg-[#181512] flex items-center justify-center">
+                    <img src="logorejuvenecenter.jpeg" alt="Logo Rejuvenecenter" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+
+        <!-- Nombre y Descripción -->
+        <h1 class="font-serif-brand text-3xl font-bold tracking-wide text-[#2E251C] leading-tight">
+            Rejuvenecenter
+        </h1>
+        <p class="text-[11px] uppercase tracking-[0.18em] text-[#9E7E53] font-semibold mt-0.5 mb-2">
+            Estética Avanzada • Quito
+        </p>
+        <p class="text-xs text-center text-[#5C4E3E] max-w-[280px] leading-relaxed mb-5">
+            Botox • Ácido Hialurónico • Bioestimuladores • Cámara de Colágeno
+        </p>
+
+        <!-- Lista de Botones -->
+        <div class="w-full space-y-2.5">
+
+            <!-- 1. Guardar Contacto (vCard) -->
+            <button onclick="descargarVCard()" class="btn-card w-full bg-[#3D3226] hover:bg-[#2E251C] text-[#FAF7F2] rounded-2xl py-3 px-4 flex items-center justify-between shadow-sm border border-[#B6976A]/40 cursor-pointer">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-9 h-9 rounded-xl bg-[#B6976A]/20 flex items-center justify-center text-[#DFC8A2]">
+                        <i class="fa-solid fa-address-book text-base"></i>
+                    </div>
+                    <div class="text-left">
+                        <span class="block text-sm font-semibold tracking-wide">Guardar contacto</span>
+                        <span class="block text-[11px] text-[#D5C7B6]">Agregar a tu agenda telefónica</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-download text-xs text-[#DFC8A2]"></i>
+            </button>
+
+            <!-- 2. WhatsApp Agendar Citas -->
+            <a href="https://wa.me/593983362355?text=Hola%20Rejuvenecenter%2C%20quisiera%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer" class="btn-card w-full bg-white/90 hover:bg-white text-[#3D3226] rounded-2xl py-3 px-4 flex items-center justify-between shadow-sm border border-[#DECDB6]">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-9 h-9 rounded-xl bg-[#EFE6D8] flex items-center justify-center text-[#9E7E53]">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                    </div>
+                    <div class="text-left">
+                        <span class="block text-sm font-semibold">Agendar citas</span>
+                        <span class="block text-[11px] text-[#7D6C58]">WhatsApp • 098 336 2355</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right text-xs text-[#B6976A]"></i>
+            </a>
+
+            <!-- 3. WhatsApp Facturas -->
+            <a href="https://wa.me/593984706894?text=Hola%20Rejuvenecenter%2C%20me%20comunico%20por%20el%20tema%20de%20facturaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="btn-card w-full bg-white/90 hover:bg-white text-[#3D3226] rounded-2xl py-3 px-4 flex items-center justify-between shadow-sm border border-[#DECDB6]">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-9 h-9 rounded-xl bg-[#EFE6D8] flex items-center justify-center text-[#9E7E53]">
+                        <i class="fa-solid fa-file-invoice-dollar text-base"></i>
+                    </div>
+                    <div class="text-left">
+                        <span class="block text-sm font-semibold">Facturación</span>
+                        <span class="block text-[11px] text-[#7D6C58]">WhatsApp • 098 470 6894</span>
+                    </div>
+                </div>
+                <i class="fa-brands fa-whatsapp text-sm text-[#B6976A]"></i>
+            </a>
+
+            <!-- 4. Instagram -->
+            <a href="https://www.instagram.com/rejuvenecenter_ec/" target="_blank" rel="noopener noreferrer" class="btn-card w-full bg-white/90 hover:bg-white text-[#3D3226] rounded-2xl py-3 px-4 flex items-center justify-between shadow-sm border border-[#DECDB6]">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-9 h-9 rounded-xl bg-[#EFE6D8] flex items-center justify-center text-[#9E7E53]">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                    </div>
+                    <div class="text-left">
+                        <span class="block text-sm font-semibold">Instagram</span>
+                        <span class="block text-[11px] text-[#7D6C58]">@rejuvenecenter_ec</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-[#B6976A]"></i>
+            </a>
+
+            <!-- 5. Facebook -->
+            <a href="https://www.facebook.com/Rejuvenecenter.ec?rdid=rZlnieYaxITELX4S&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Cj7gtftKS%2F#" target="_blank" rel="noopener noreferrer" class="btn-card w-full bg-white/90 hover:bg-white text-[#3D3226] rounded-2xl py-3 px-4 flex items-center justify-between shadow-sm border border-[#DECDB6]">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-9 h-9 rounded-xl bg-[#EFE6D8] flex items-center justify-center text-[#9E7E53]">
+                        <i class="fa-brands fa-facebook-f text-base"></i>
+                    </div>
+                    <div class="text-left">
+                        <span class="block text-sm font-semibold">Facebook</span>
+                        <span class="block text-[11px] text-[#7D6C58]">Rejuvenecenter</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-[#B6976A]"></i>
+            </a>
+
+        </div>
+    </main>
+
+    <!-- Footer Tap Me -->
+    <footer class="mt-5 pt-2 flex flex-col items-center">
+        <a href="https://tapme.ec" target="_blank" rel="noopener noreferrer" class="opacity-80 hover:opacity-100 transition-opacity">
+            <img src="logotapme.png" alt="Tap Me" class="w-24 h-auto object-contain">
+        </a>
+    </footer>
+
+    <!-- Script para generar y descargar vCard -->
+    <script>
+        function descargarVCard() {
+            const vcard = [
+                "BEGIN:VCARD",
+                "VERSION:3.0",
+                "N:Rejuvenecenter;;;;",
+                "FN:Rejuvenecenter",
+                "ORG:Rejuvenecenter Estética Avanzada",
+                "TITLE:Belleza, cosmética y cuidado personal",
+                "TEL;TYPE=CELL,VOICE:+593983362355",
+                "TEL;TYPE=WORK,VOICE:+593984706894",
+                "ADR;TYPE=WORK:;;Edificio MedPlaza Piso 6 Consultorio 601, frente al CC La Y;Quito;;170102;Ecuador",
+                "URL:https://www.instagram.com/rejuvenecenter_ec/",
+                "NOTE:Citas: 098 336 2355 | Facturación: 098 470 6894. Botox, Ácido Hialurónico, Bioestimuladores y Cámara de Colágeno.",
+                "END:VCARD"
+            ].join("\n");
+
+            const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "Rejuvenecenter.vcf";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
